@@ -1,0 +1,285 @@
+/* ==========================================
+   ESTILOS GENERALES Y PALETA DE COLORES
+   ========================================== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+}
+
+.contenedor {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a {
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* ==========================================
+   HEADER (ENCABEZADO)
+   ========================================== */
+.encabezado {
+    background-color: #ffffff; /* Fondo blanco original de la barra superior */
+    padding: 15px 0;
+}
+
+.encabezado .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.encabezado nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+.encabezado nav ul li a {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* ==========================================
+   PRESENTACIÓN (ESPACIO SIN HUMO) -> AZUL/MORADO
+   ========================================== */
+.presentacion {
+    background-color: #3b3b8c; /* El tono azul oscuro exacto de tu captura */
+    padding: 60px 0;
+    color: #ffffff;
+}
+
+.presentacion .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.introduccion-presentacion h1 {
+    font-size: 2.5em;
+    color: #ffffff;
+}
+
+.introduccion-presentacion h1 span {
+    color: #ffffff;
+}
+
+.aprender-mas {
+    display: inline-block;
+    background-color: #8fa1a1; /* Gris verdoso del botón */
+    color: #333333;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* ==========================================
+   ACCESO RÁPIDO -> FONDO GRIS
+   ========================================== */
+.acceso-rapido {
+    background-color: #aaaaaa; /* Fondo gris de tu imagen */
+    padding: 40px 0;
+}
+
+.acceso-rapido h2 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 30px;
+}
+
+.acceso-rapido ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.acceso-rapido figure {
+    text-align: center;
+    margin: 15px;
+}
+
+.acceso-rapido figcaption h3 a {
+    color: #ffffff;
+}
+
+/* ==========================================
+   BLOQUE DE CONTENIDO (NOTICIAS + ASIDE)
+   ========================================== */
+.bloque-contenido {
+    background-color: #f7f5d1; /* El tono cremita claro de fondo en las noticias */
+    padding: 40px 0;
+}
+
+.bloque-contenido .contenedor {
+    display: flex;
+    gap: 40px;
+}
+
+/* Artículos (Izquierda) */
+.articulos {
+    flex: 3;
+}
+
+.articulos h2 {
+    color: #333333;
+    border-bottom: 2px solid #3b3b8c;
+    padding-bottom: 10px;
+}
+
+/* CORRECCIÓN DE LA ESTRUCTURA: Alineación perfecta estilo Captura */
+.articulos article {
+    display: block; /* Mantenemos el flujo de bloque original */
+    margin-bottom: 40px;
+    overflow: hidden; /* Evita desajustes */
+}
+
+/* La imagen se alinea a la izquierda y el texto sube de forma natural a su lado */
+.articulos article img {
+    float: left; 
+    margin-right: 20px;
+    margin-bottom: 10px;
+    max-width: 100%; /* Respeta su tamaño original del index */
+    height: auto;
+}
+
+.articulos article h1 {
+    margin-top: 0;
+    font-size: 1.6em;
+}
+
+.articulos article h1 a {
+    color: #333333; /* Color oscuro del título */
+}
+
+.articulos article p {
+    margin-top: 5px;
+    line-height: 1.5;
+    color: #333333;
+}
+
+/* Lateral / Eventos (Derecha) -> CUADRO GRIS */
+.complementario {
+    flex: 1;
+    background-color: #aaaaaa; /* Mismo gris exacto de la captura */
+    padding: 20px;
+    color: #ffffff;
+    height: fit-content;
+}
+
+.complementario h2 {
+    color: #ffffff;
+    font-size: 1.4em;
+    margin-top: 0;
+}
+
+.complementario ul {
+    list-style: none;
+    padding: 0;
+}
+
+.complementario ul li {
+    padding: 10px 0;
+}
+
+.complementario ul li a {
+    color: #ffffff;
+}
+
+/* ==========================================
+   SECCIÓN DE SUSCRIPCIÓN
+   ========================================== */
+.suscripcion {
+    background-color: #ffffff;
+    color: #333333;
+    padding: 50px 0;
+    text-align: center;
+}
+
+.suscripcion h2 {
+    margin-bottom: 25px;
+    color: #3b3b8c;
+}
+
+.suscripcion form input[type="text"],
+.suscripcion form input[type="email"] {
+    padding: 12px 20px;
+    border: 1px solid #3b3b8c;
+    border-radius: 4px;
+    width: 250px;
+    margin: 5px;
+}
+
+.suscripcion form input[type="submit"] {
+    background-color: #3b3b8c;
+    color: #ffffff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ==========================================
+   FOOTER (PIE DE PÁGINA)
+   ========================================== */
+.piedepagina {
+    background-color: #3b3b8c;
+    padding: 30px 0;
+    color: #ffffff;
+}
+
+.piedepagina .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.piedepagina nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 15px;
+}
+
+.piedepagina nav ul li a {
+    color: #ffffff;
+}
+
+/* ==========================================
+   REDES SOCIALES FLOTANTES (Fieles al original)
+   ========================================== */
+.social {
+    position: fixed; 
+    right: 20px;     
+    top: 50%;        
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column; 
+    gap: 10px;
+    z-index: 1000;   
+}
+
+.social a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.social img {
+    width: 50px; /* Tamaño idéntico al de tus capturas de pantalla */
+    height: 50px;
+    object-fit: contain;
+}
